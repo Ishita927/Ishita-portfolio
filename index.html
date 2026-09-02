@@ -1,135 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ishita Mathur | AI Engineer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ishita Mathur | AI/ML Engineer</title>
+<meta name="description" content="Ishita Mathur — AI/ML Engineer building agentic AI systems, LLM pipelines, and cloud-deployed ML products." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
+<div class="scroll-progress" id="scrollProgress"></div>
+
 <!-- NAVBAR -->
-<nav class="navbar">
-  <div class="logo">Ishita Mathur</div>
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#tools">Tools</a></li>
-    <li><a href="#contact">Contact</a></li>
+<nav class="navbar" id="navbar">
+  <div class="logo"><span class="logo-mark">IM</span>Ishita Mathur</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
+    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+    <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+    <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+    <li><a href="#credentials" class="nav-link" data-section="credentials">Credentials</a></li>
+    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
 <section id="home" class="hero">
-  <div class="hero-text">
-    <h1>Hi, I'm Ishita 👋</h1>
-    <h2>AI / ML Engineer</h2>
-    <p>I build AI-powered systems, intelligent APIs, and scalable products.</p>
+  <div class="hero-text reveal">
+    <p class="eyebrow-status"><span class="status-dot"></span>Open to AI/ML roles</p>
+    <h1>Hi, I'm Ishita.<br>I build systems that <span class="text-accent">reason, sense,</span> and <span class="text-accent">respond.</span></h1>
+    <p class="hero-sub">AI/ML Engineering student shipping agentic AI, LLM pipelines, and cloud-deployed ML products — from a cyber digital twin at IIT Kharagpur to real-time AQI forecasting on live sensor data.</p>
     <div class="buttons">
       <a href="#projects" class="btn primary">View Projects</a>
-      <a href="assets\images\Resume.pdf"
-        class="btn secondary"
-        download
-       >
-      Download Resume
+      <a href="assets\images\Resume_ishita.pdf" class="btn secondary" download>
+        <i class="fa-solid fa-arrow-down"></i> Download Resume
       </a>
-
     </div>
   </div>
-  <div class="hero-image">
-    <img src="assets/profile4.png" alt="Ishita Mathur">
+
+  <div class="hero-photo reveal">
+    <div class="hero-photo-frame">
+      <img src="assets\me.jpeg" alt="Ishita Mathur">
+    </div>
+    <div class="hero-photo-tag">
+      <span class="feed-tag">NOW</span> Agentic Cyber Digital Twin — IIT Kharagpur
+    </div>
   </div>
-</section>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="section">
-  <h2>About Me</h2>
-  <p>
-    I am Ishita Mathur, an aspiring AI/ML Engineer with a strong passion for building intelligent systems that solve real-world problems. Currently pursuing my degree in Artificial Intelligence Engineering, I am deeply interested in exploring how data, algorithms, and models come together to create impactful technology.
-
-My core interests include Machine Learning, Deep Learning, Computer Vision, and Natural Language Processing. I enjoy working on hands-on projects, experimenting with modern frameworks, and continuously learning about emerging trends in AI. I believe in writing clean, scalable code and focusing on solutions that are both technically sound and practically useful.
-
-Beyond technical skills, I value discipline, consistency, and personal growth. I am constantly working on improving my focus, communication, and problem-solving abilities to grow not only as an engineer but also as an individual.
-
-Driven by curiosity and a desire to innovate, my goal is to contribute to meaningful AI-driven products and continue evolving as a skilled and responsible AI/ML professional.
+<section id="about" class="section reveal">
+  <span class="section-index">01</span>
+  <h2>About</h2>
+  <div class="about-grid">
+    <p class="about-lead">I'm an AI/ML Engineering student who likes turning research ideas — agentic reasoning, retrieval-augmented generation, signal-driven prediction — into systems that actually run in production.</p>
+    <div class="about-body">
+      <p>My work spans agentic AI and LLM-driven automation, computer vision, and NLP, usually with a cloud deployment or embedded system on the other end. Recent projects range from an agentic cyber digital twin for autonomous attack detection to a multilingual survey-audit pipeline and a next-hour AQI forecasting model running on live IoT sensors.</p>
+      <p>I care about writing code that ships — clean, tested, and monitored — as much as I care about the model behind it. Outside of coursework, I compete in hackathons, mentor through GirlScript Summer of Code, and keep working through a backlog of DSA problems.</p>
+    </div>
+  </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section">
+<section id="skills" class="section reveal">
+  <span class="section-index">02</span>
   <h2>Skills</h2>
 
-  <!-- Programming Languages -->
   <div class="skills-category">
-    <h3>Programming Languages</h3>
+    <h3>AI / ML &amp; Generative AI</h3>
     <div class="grid">
-      <div class="card">Python</div>
-      <div class="card">Java</div>
-      <div class="card">C / C++</div>
-      <div class="card">JavaScript</div>
-      <div class="card">HTML / CSS</div>
-      <div class="card">Linux</div>
+      <div class="card">Agentic AI</div>
+      <div class="card">Large Language Models</div>
+      <div class="card">RAG</div>
+      <div class="card">Vector Databases</div>
+      <div class="card">Machine Learning</div>
+      <div class="card">Deep Learning</div>
+      <div class="card">Prompt Engineering</div>
+      <div class="card">NLP</div>
+      <div class="card">Probability &amp; Statistics</div>
     </div>
   </div>
 
-  <!-- Database Systems -->
   <div class="skills-category">
-    <h3>Database Systems</h3>
-    <div class="grid">
-      <div class="card">MySQL</div>
-      <div class="card">MongoDB</div>
-    </div>
-  </div>
-
-  <!-- Data Science & Machine Learning -->
-  <div class="skills-category">
-    <h3>Data Science & Machine Learning</h3>
+    <h3>Frameworks &amp; Libraries</h3>
     <div class="grid">
       <div class="card">TensorFlow</div>
+      <div class="card">PyTorch</div>
       <div class="card">Hugging Face Transformers</div>
       <div class="card">Scikit-learn</div>
       <div class="card">NumPy</div>
       <div class="card">Pandas</div>
       <div class="card">Matplotlib</div>
       <div class="card">Seaborn</div>
-      <div class="card">PyTorch</div>
     </div>
   </div>
 
-  <!-- Frameworks & MLOps -->
   <div class="skills-category">
-    <h3>Frameworks & MLOps</h3>
+    <h3>Development &amp; MLOps</h3>
     <div class="grid">
       <div class="card">Flask</div>
-      <div class="card">Google Cloud</div>
-      <div class="card">Docker</div>
+      <div class="card">REST APIs</div>
+      <div class="card">CI/CD Pipelines</div>
+      <div class="card">Google Cloud Run</div>
       <div class="card">AWS EC2</div>
-      <div class="card">GitHub Actions</div>
+      <div class="card">Docker</div>
       <div class="card">MLflow</div>
       <div class="card">Dagshub</div>
+      <div class="card">Raspberry Pi</div>
     </div>
   </div>
 
-  <!-- Tools & Platforms -->
   <div class="skills-category">
-    <h3>Tools & Platforms</h3>
+    <h3>Languages &amp; Data</h3>
     <div class="grid">
-      <div class="card">Git</div>
-      <div class="card">GitHub</div>
-      <div class="card">Google Colab</div>
-      <div class="card">Jupyter Notebook</div>
+      <div class="card">Python</div>
+      <div class="card">Java</div>
+      <div class="card">C / C++</div>
+      <div class="card">JavaScript</div>
+      <div class="card">MySQL</div>
+      <div class="card">MongoDB</div>
+      <div class="card">Data Preprocessing</div>
+      <div class="card">Feature Engineering</div>
+      <div class="card">EDA</div>
     </div>
   </div>
 
-  <!-- Computer Fundamentals -->
   <div class="skills-category">
     <h3>Computer Fundamentals</h3>
     <div class="grid">
@@ -140,157 +144,119 @@ Driven by curiosity and a desire to innovate, my goal is to contribute to meanin
       <div class="card">DSA</div>
     </div>
   </div>
-
 </section>
-
-<!-- EDUCATION -->
-<section id="education" class="section">
-  <h2>Education</h2>
-  <div class="timeline">
-
-    <div class="timeline-item">
-      <span>2023 – 2027</span>
-      <p><strong>B.Tech in Artificial Intelligence & Machine Learning</strong><br>
-      Birla Institute of Technology, Mesra</p>
-    </div>
-
-    <div class="timeline-item">
-      <span>2021 – 2023</span>
-      <p><strong>Senior Secondary School</strong><br>
-      L.B.S. Public School</p>
-    </div>
-
-    <div class="timeline-item">
-      <span>2008 – 2021</span>
-      <p><strong>High School</strong><br>
-      St. Anselm’s Sr. Sec School</p>
-    </div>
-
-  </div>
-</section>
-
 
 <!-- EXPERIENCE -->
-<section id="experience" class="section">
+<section id="experience" class="section reveal">
+  <span class="section-index">03</span>
   <h2>Experience</h2>
 
-  <div class="timeline">
+  <div class="exp-timeline">
 
-    <!-- ONEDOSE AI -->
-    <div class="timeline-item">
-      <span>Python AI Intern – ONEDOSE AI (Jun 2025 – Aug 2025)</span>
-
-      <ul class="experience-points">
-        <li>
-          Designed and implemented an <strong>OCR correction pipeline</strong> using
-          <strong>Gemini 2.5 Flash</strong>, significantly improving text extraction accuracy
-          from handwritten and scanned medical prescriptions.
-        </li>
-
-        <li>
-          Built <strong>LLM-powered APIs</strong> to post-process OCR outputs, correct medical
-          terminology, and normalize extracted data into structured formats.
-        </li>
-
-        <li>
-          Developed and deployed <strong>Flask-based microservices</strong> on
-          <strong>Google Cloud Run</strong>, ensuring scalable, containerized, and
-          production-ready AI services.
-        </li>
-
-        <li>
-          Implemented <strong>CI/CD pipelines</strong> for automated build, testing, and
-          deployment, enabling faster iteration cycles and reliable model/API updates.
-        </li>
-
-        <li>
-          Contributed to <strong>AI proof-of-concepts (PoCs)</strong> by experimenting with:
-          <ul>
-            <li>LLM fine-tuning strategies for domain-specific accuracy</li>
-            <li>Model quantization techniques to optimize inference performance and reduce latency</li>
-            <li>Responsible AI practices including safe prompting, output validation, and bias-aware experimentation</li>
-          </ul>
-        </li>
-
-        <li>
-          Collaborated with cross-functional teams to evaluate AI solutions, document findings,
-          and integrate research outcomes into internal tools and workflows.
-        </li>
-      </ul>
+    <div class="exp-item">
+      <div class="exp-time"><span>May 2026 – Jul 2026</span></div>
+      <div class="exp-body">
+        <h3>Summer Research Intern — IIT Kharagpur</h3>
+        <p class="exp-meta">SWAN Laboratory · Agentic AI Systems</p>
+        <ul class="experience-points">
+          <li>Engineered an <strong>Agentic Cyber Digital Twin</strong> for autonomous cyber-attack detection and defense, simulating real-time threat scenarios.</li>
+          <li>Integrated <strong>LLMs</strong>, agentic workflows, and <strong>Contextual Multi-Armed Bandits (CMAB)</strong> for adaptive, reinforcement-learning-driven threat analysis.</li>
+          <li>Designed a simulation-driven feedback architecture, improving decision-making accuracy by an estimated <strong>15%</strong>.</li>
+        </ul>
+      </div>
     </div>
 
-    <!-- CODSOFT -->
-    <div class="timeline-item">
-      <span>C++ Intern – CodSoft (Jun 2024 – Jul 2024)</span>
-      <ul class="experience-points">
-        <li>
-          Completed multiple hands-on programming tasks using <strong>C++</strong>,
-          strengthening understanding of core programming concepts and problem-solving skills.
-        </li>
-      </ul>
+    <div class="exp-item">
+      <div class="exp-time"><span>Mar 2026 – Apr 2026</span></div>
+      <div class="exp-body">
+        <h3>AI Intern — Zeex AI</h3>
+        <p class="exp-meta">Multilingual Data Systems</p>
+        <ul class="experience-points">
+          <li>Built an <strong>LLM-based multilingual survey audit system</strong>, reducing manual validation effort by an estimated 30–40%.</li>
+          <li>Deployed <strong>Sarvam AI</strong> for automated anomaly detection in survey responses, improving data quality prior to analysis.</li>
+          <li>Strengthened data-validation accuracy feeding into <strong>Power BI</strong> analytics pipelines, reducing reporting errors.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-time"><span>Jun 2025 – Aug 2025</span></div>
+      <div class="exp-body">
+        <h3>Python AI Intern — ONEDOSE AI</h3>
+        <p class="exp-meta">OCR &amp; Medical NLP</p>
+        <ul class="experience-points">
+          <li>Architected an <strong>OCR correction pipeline</strong> using <strong>Gemini 2.5 Flash</strong>, improving transcription accuracy from handwritten prescriptions by an estimated 35%.</li>
+          <li>Enhanced <strong>LLM API</strong> integration for structured medical data normalization, improving downstream data consistency.</li>
+          <li>Automated deployment of <strong>Flask microservices</strong> on <strong>Google Cloud Run</strong> via CI/CD pipelines, streamlining release cycles.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-time"><span>Jun 2024 – Jul 2024</span></div>
+      <div class="exp-body">
+        <h3>C++ Intern — CodSoft</h3>
+        <p class="exp-meta">Core Programming</p>
+        <ul class="experience-points">
+          <li>Completed multiple hands-on programming tasks in <strong>C++</strong>, strengthening core programming and problem-solving skills.</li>
+        </ul>
+      </div>
     </div>
 
   </div>
 </section>
 
-
 <!-- PROJECTS -->
-<section id="projects" class="section">
+<section id="projects" class="section reveal">
+  <span class="section-index">04</span>
   <h2>Projects</h2>
 
-  <div class="grid">
+  <div class="grid projects-grid">
 
-    <!-- Gunshot Detector -->
     <div class="card project-card">
-      <img src="assets/gunshot.png" alt="Gunshot Direction Detector">
+      <div class="project-thumb"><i class="fa-solid fa-wind"></i></div>
+      <h3>Aero Sense — Hyper-Local AQI Monitoring &amp; Prediction</h3>
+      <p>Real-time air-quality monitoring and next-hour forecasting using IoT sensors, an LSTM model, and a FastAPI/Flask backend on MongoDB.</p>
+      <p class="tech">IoT • LSTM • FastAPI/Flask • MongoDB</p>
+      <a href="https://github.com/yourusername/aero-sense" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <div class="card project-card">
+      <div class="project-thumb"><i class="fa-solid fa-satellite-dish"></i></div>
       <h3>Gunshot Direction Detector System</h3>
-      <p>
-        Designed a system to detect and localize gunshot direction using
-        microphone arrays and signal processing techniques, implemented on
-        Raspberry Pi.
-      </p>
+      <p>Microphone-array-based embedded system that estimates gunshot direction in real time using signal-processing techniques on a Raspberry Pi.</p>
       <p class="tech">Raspberry Pi • Python • Signal Processing</p>
       <a href="https://github.com/yourusername/gunshot-detector" target="_blank" class="github-link">
         <i class="fa-brands fa-github"></i> View on GitHub
       </a>
     </div>
 
-    <!-- AI Quiz Generator -->
     <div class="card project-card">
-      <img src="assets/quiz.png" alt="AI Quiz Generator">
+      <div class="project-thumb"><i class="fa-solid fa-user-secret"></i></div>
+      <h3>Multi-Modal Impersonation Scam Detection</h3>
+      <p>ML system that flags impersonation scams by analyzing profile metadata and conversational behavior patterns.</p>
+      <p class="tech">Python • Scikit-learn • NLP • Pandas</p>
+      <a href="https://github.com/yourusername/impersonation-scam-detection" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <div class="card project-card">
+      <div class="project-thumb"><i class="fa-solid fa-circle-question"></i></div>
       <h3>AI Quiz Generator</h3>
-      <p>
-        Built an AI-powered quiz generation system using large language models
-        to automatically generate topic-based questions.
-      </p>
-      <p class="tech">LLMs • Hugging Face • Python</p>
+      <p>Image-to-quiz generation pipeline that produces exam-level questions from visual inputs using LLMs and computer vision.</p>
+      <p class="tech">LLMs • Computer Vision • Python</p>
       <a href="https://github.com/yourusername/ai-quiz-generator" target="_blank" class="github-link">
         <i class="fa-brands fa-github"></i> View on GitHub
       </a>
     </div>
 
-    <!-- Fake Instagram Detector -->
     <div class="card project-card">
-      <img src="assets/instagram.png" alt="Fake Instagram Detector">
-      <h3>Fake Instagram Account Detector</h3>
-      <p>
-        Developed a machine learning model to identify fake Instagram accounts
-        using bio text analysis, posting patterns, and follower metrics.
-      </p>
-      <p class="tech">Python • Scikit-learn • NLP • Pandas</p>
-      <a href="https://github.com/yourusername/fake-instagram-detector" target="_blank" class="github-link">
-        <i class="fa-brands fa-github"></i> View on GitHub
-      </a>
-    </div>
-
-    <!-- E-Waste Website -->
-    <div class="card project-card">
-      <img src="assets/ewaste.png" alt="E-Waste Management Website">
+      <div class="project-thumb"><i class="fa-solid fa-recycle"></i></div>
       <h3>E-Waste Management Website</h3>
-      <p>
-        Developed a full-stack website to spread awareness about e-waste
-        management, recycling methods, and environmental impact.
-      </p>
+      <p>Full-stack website spreading awareness about e-waste management, recycling methods, and environmental impact.</p>
       <p class="tech">HTML • CSS • JavaScript • PHP • MySQL</p>
       <a href="https://github.com/yourusername/e-waste-website" target="_blank" class="github-link">
         <i class="fa-brands fa-github"></i> View on GitHub
@@ -300,174 +266,144 @@ Driven by curiosity and a desire to innovate, my goal is to contribute to meanin
   </div>
 </section>
 
-<!-- TOOLS -->
- <!-- TOOLS -->
-<section id="tools" class="section">
-  <h2>Tools & Platforms</h2>
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <span class="section-index">05</span>
+  <h2>Education</h2>
+  <div class="timeline">
 
-  <div class="grid tools-grid">
-
-    <!-- Programming / Platforms -->
-    <div class="card tool-card">
-      <i class="fa-brands fa-python"></i>
-      <span>Python</span>
+    <div class="timeline-item">
+      <span>2023 – 2027</span>
+      <p><strong>B.Tech in Artificial Intelligence &amp; Machine Learning</strong> · CGPA 8.32/10<br>
+      Birla Institute of Technology, Mesra<br>
+      <em>Coursework: Machine Learning, Deep Learning, Modern AI, Operating Systems, Image Processing, Information Retrieval, DSA, Probability &amp; Statistics</em></p>
     </div>
 
-    <div class="card tool-card">
-      <i class="fa-solid fa-code"></i>
-      <span>C / C++</span>
+    <div class="timeline-item">
+      <span>2021 – 2023</span>
+      <p><strong>Senior Secondary (CBSE)</strong> · 84.9%<br>
+      L.B.S. Public School</p>
     </div>
 
-    <div class="card tool-card">
-      <i class="fa-brands fa-linux"></i>
-      <span>Linux</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-terminal"></i>
-      <span>MATLAB</span>
-    </div>
-
-    <!-- ML / AI -->
-    <div class="card tool-card">
-      <i class="fa-solid fa-brain"></i>
-      <span>Machine Learning</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-robot"></i>
-      <span>Deep Learning</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-language"></i>
-      <span>NLP</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-chart-line"></i>
-      <span>MLflow</span>
-    </div>
-
-    <!-- Frameworks / DevOps -->
-    <div class="card tool-card">
-      <i class="fa-solid fa-flask"></i>
-      <span>Flask</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-brands fa-docker"></i>
-      <span>Docker</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-cloud"></i>
-      <span>Cloud</span>
-    </div>
-
-    <!-- Databases -->
-    <div class="card tool-card">
-      <i class="fa-solid fa-database"></i>
-      <span>MySQL</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-leaf"></i>
-      <span>MongoDB</span>
-    </div>
-
-    <!-- Tools -->
-    <div class="card tool-card">
-      <i class="fa-brands fa-git-alt"></i>
-      <span>Git</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-brands fa-github"></i>
-      <span>GitHub</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-book"></i>
-      <span>Jupyter</span>
-    </div>
-
-    <div class="card tool-card">
-      <i class="fa-solid fa-laptop-code"></i>
-      <span>LeetCode</span>
+    <div class="timeline-item">
+      <span>2008 – 2021</span>
+      <p><strong>High School (CBSE)</strong> · 91%<br>
+      St. Anselm's Sr. Sec. School</p>
     </div>
 
   </div>
 </section>
 
+<!-- CREDENTIALS: Certifications + Achievements -->
+<section id="credentials" class="section reveal">
+  <span class="section-index">06</span>
+  <h2>Credentials</h2>
+
+  <div class="credentials-grid">
+    <div class="credential-col">
+      <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
+      <ul class="cred-list">
+        <li>Machine Learning — Coursera</li>
+        <li>Human Computer Interaction — IIIT Delhi (NPTEL)</li>
+        <li>Introduction to Generative AI — Google Cloud</li>
+        <li>Prompt Engineering with GitHub Copilot — Microsoft</li>
+        <li>Machine Learning with Python &amp; Flask — Udemy</li>
+        <li>Soft Skills — IIT Roorkee (NPTEL)</li>
+        <li>Linear Regression and Logistic Regression in Python — Udemy</li>
+      </ul>
+    </div>
+    <div class="credential-col">
+      <h3><i class="fa-solid fa-trophy"></i> Achievements</h3>
+      <ul class="cred-list">
+        <li>Finalist — Indian Innovates 2026</li>
+        <li>4th Place — BIT NISAN Innovation Competition (₹1,00,000 grant)</li>
+        <li>Top 10 Finalist — Smart India Hackathon (2025, 2023)</li>
+        <li>Contributor/Mentee — GirlScript Summer of Code (GSSoC) 2026</li>
+        <li>300+ DSA problems solved across competitive platforms</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools" class="section reveal">
+  <span class="section-index">07</span>
+  <h2>Tools &amp; Platforms</h2>
+
+  <div class="grid tools-grid">
+    <div class="card tool-card"><i class="fa-brands fa-python"></i><span>Python</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-code"></i><span>C / C++</span></div>
+    <div class="card tool-card"><i class="fa-brands fa-linux"></i><span>Linux</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-terminal"></i><span>MATLAB</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-brain"></i><span>Machine Learning</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-robot"></i><span>Deep Learning</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-language"></i><span>NLP</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-chart-line"></i><span>MLflow</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-flask"></i><span>Flask</span></div>
+    <div class="card tool-card"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-cloud"></i><span>Google Cloud / AWS</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+    <div class="card tool-card"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+    <div class="card tool-card"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-book"></i><span>Jupyter</span></div>
+    <div class="card tool-card"><i class="fa-solid fa-laptop-code"></i><span>LeetCode</span></div>
+  </div>
+</section>
 
 <!-- CONTACT -->
-<section id="contact" class="section">
-  <h2>Contact Me</h2>
+<section id="contact" class="section reveal">
+  <span class="section-index">08</span>
+  <h2>Contact</h2>
 
   <div class="contact-wrapper">
 
-    <!-- Contact Info -->
     <div class="contact-info">
       <p>
         <i class="fa-solid fa-envelope"></i>
-        <a href="mailto:ishitamathur927@gmail.com">
-          ishitamathur927@gmail.com
-        </a>
+        <a href="mailto:ishitamathur927@gmail.com" id="emailLink">ishitamathur927@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button" aria-label="Copy email"><i class="fa-regular fa-copy"></i></button>
       </p>
-
       <p>
         <i class="fa-solid fa-phone"></i>
-        <a href="tel:+917073660987">
-          +91 7073660987
-        </a>
+        <a href="tel:+917073660987">+91 7073660987</a>
       </p>
-
       <p>
         <i class="fa-solid fa-location-dot"></i>
         Jaipur, Rajasthan, India
       </p>
+      <div class="social-links contact-social">
+        <a href="https://www.linkedin.com/in/ishita-mathur-194978290/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://leetcode.com/yourusername" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-laptop-code"></i></a>
+        <a href="https://x.com/IshitaMath3772" target="_blank" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
     </div>
 
-    <!-- Contact Form -->
-    <form
-      name="contact"
-      method="POST"
-      data-netlify="true"
-      class="contact-form"
-    >
-      <!-- REQUIRED hidden input -->
+    <form name="contact" method="POST" data-netlify="true" class="contact-form" id="contactForm">
       <input type="hidden" name="form-name" value="contact">
-
       <input type="text" name="name" placeholder="Your Name" required />
       <input type="email" name="email" placeholder="Your Email" required />
-      <textarea name="message" placeholder="Your Message" required></textarea>
-
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
       <button type="submit" class="btn primary">Send Message</button>
+      <p class="form-status" id="formStatus"></p>
     </form>
-
 
   </div>
 </section>
 
-
 <!-- FOOTER -->
 <footer class="footer">
   <div class="social-links">
-    <a href="https://www.linkedin.com/in/ishita-mathur-194978290/" target="_blank">
-      <i class="fa-brands fa-linkedin"></i>
-    </a>
-    <a href="https://www.instagram.com/ishita_mathur08/" target="_blank">
-      <i class="fa-brands fa-instagram"></i>
-    </a>
-    <a href="https://x.com/IshitaMath3772" target="_blank">
-      <i class="fa-brands fa-x-twitter"></i>
-    </a>
+    <a href="https://www.linkedin.com/in/ishita-mathur-194978290/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://www.instagram.com/ishita_mathur08/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://x.com/IshitaMath3772" target="_blank" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
   </div>
-
   <p>© 2026 Ishita Mathur</p>
 </footer>
 
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
+<script src="script.js"></script>
 </body>
 </html>

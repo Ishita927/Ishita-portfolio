@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ishita Mathur | AI Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Ishita Mathur</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Hi, I'm Ishita 👋</h1>
+    <h2>AI / ML Engineer</h2>
+    <p>I build AI-powered systems, intelligent APIs, and scalable products.</p>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="assets\images\Resume_ishita.pdf"
+        class="btn secondary"
+        download
+       >
+      Download Resume
+      </a>
+
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="assets\me.jpeg" alt="Ishita Mathur">
+  </div>
+</section>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I am Ishita Mathur, an aspiring AI/ML Engineer with a strong passion for building intelligent systems that solve real-world problems. Currently pursuing my degree in Artificial Intelligence Engineering, I am deeply interested in exploring how data, algorithms, and models come together to create impactful technology.
+
+My core interests include Machine Learning, Deep Learning, Computer Vision, and Natural Language Processing. I enjoy working on hands-on projects, experimenting with modern frameworks, and continuously learning about emerging trends in AI. I believe in writing clean, scalable code and focusing on solutions that are both technically sound and practically useful.
+
+Beyond technical skills, I value discipline, consistency, and personal growth. I am constantly working on improving my focus, communication, and problem-solving abilities to grow not only as an engineer but also as an individual.
+
+Driven by curiosity and a desire to innovate, my goal is to contribute to meaningful AI-driven products and continue evolving as a skilled and responsible AI/ML professional.
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <!-- Programming Languages -->
+  <div class="skills-category">
+    <h3>Programming Languages</h3>
+    <div class="grid">
+      <div class="card">Python</div>
+      <div class="card">Java</div>
+      <div class="card">C / C++</div>
+      <div class="card">JavaScript</div>
+      <div class="card">HTML / CSS</div>
+      <div class="card">Linux</div>
+    </div>
+  </div>
+
+  <!-- Database Systems -->
+  <div class="skills-category">
+    <h3>Database Systems</h3>
+    <div class="grid">
+      <div class="card">MySQL</div>
+      <div class="card">MongoDB</div>
+    </div>
+  </div>
+
+  <!-- Data Science & Machine Learning -->
+  <div class="skills-category">
+    <h3>Data Science & Machine Learning</h3>
+    <div class="grid">
+      <div class="card">TensorFlow</div>
+      <div class="card">Hugging Face Transformers</div>
+      <div class="card">Scikit-learn</div>
+      <div class="card">NumPy</div>
+      <div class="card">Pandas</div>
+      <div class="card">Matplotlib</div>
+      <div class="card">Seaborn</div>
+      <div class="card">PyTorch</div>
+    </div>
+  </div>
+
+  <!-- Frameworks & MLOps -->
+  <div class="skills-category">
+    <h3>Frameworks & MLOps</h3>
+    <div class="grid">
+      <div class="card">Flask</div>
+      <div class="card">Google Cloud</div>
+      <div class="card">Docker</div>
+      <div class="card">AWS EC2</div>
+      <div class="card">GitHub Actions</div>
+      <div class="card">MLflow</div>
+      <div class="card">Dagshub</div>
+    </div>
+  </div>
+
+  <!-- Tools & Platforms -->
+  <div class="skills-category">
+    <h3>Tools & Platforms</h3>
+    <div class="grid">
+      <div class="card">Git</div>
+      <div class="card">GitHub</div>
+      <div class="card">Google Colab</div>
+      <div class="card">Jupyter Notebook</div>
+    </div>
+  </div>
+
+  <!-- Computer Fundamentals -->
+  <div class="skills-category">
+    <h3>Computer Fundamentals</h3>
+    <div class="grid">
+      <div class="card">Operating Systems</div>
+      <div class="card">DBMS</div>
+      <div class="card">OOP</div>
+      <div class="card">Computer Networks</div>
+      <div class="card">DSA</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <h2>Education</h2>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <span>2023 – 2027</span>
+      <p><strong>B.Tech in Artificial Intelligence & Machine Learning</strong><br>
+      Birla Institute of Technology, Mesra</p>
+    </div>
+
+    <div class="timeline-item">
+      <span>2021 – 2023</span>
+      <p><strong>Senior Secondary School</strong><br>
+      L.B.S. Public School</p>
+    </div>
+
+    <div class="timeline-item">
+      <span>2008 – 2021</span>
+      <p><strong>High School</strong><br>
+      St. Anselm’s Sr. Sec School</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <h2>Experience</h2>
+
+  <div class="timeline">
+
+    <!-- ONEDOSE AI -->
+    <div class="timeline-item">
+      <span>Python AI Intern – ONEDOSE AI (Jun 2025 – Aug 2025)</span>
+
+      <ul class="experience-points">
+        <li>
+          Designed and implemented an <strong>OCR correction pipeline</strong> using
+          <strong>Gemini 2.5 Flash</strong>, significantly improving text extraction accuracy
+          from handwritten and scanned medical prescriptions.
+        </li>
+
+        <li>
+          Built <strong>LLM-powered APIs</strong> to post-process OCR outputs, correct medical
+          terminology, and normalize extracted data into structured formats.
+        </li>
+
+        <li>
+          Developed and deployed <strong>Flask-based microservices</strong> on
+          <strong>Google Cloud Run</strong>, ensuring scalable, containerized, and
+          production-ready AI services.
+        </li>
+
+        <li>
+          Implemented <strong>CI/CD pipelines</strong> for automated build, testing, and
+          deployment, enabling faster iteration cycles and reliable model/API updates.
+        </li>
+
+        <li>
+          Contributed to <strong>AI proof-of-concepts (PoCs)</strong> by experimenting with:
+          <ul>
+            <li>LLM fine-tuning strategies for domain-specific accuracy</li>
+            <li>Model quantization techniques to optimize inference performance and reduce latency</li>
+            <li>Responsible AI practices including safe prompting, output validation, and bias-aware experimentation</li>
+          </ul>
+        </li>
+
+        <li>
+          Collaborated with cross-functional teams to evaluate AI solutions, document findings,
+          and integrate research outcomes into internal tools and workflows.
+        </li>
+      </ul>
+    </div>
+
+    <!-- CODSOFT -->
+    <div class="timeline-item">
+      <span>C++ Intern – CodSoft (Jun 2024 – Jul 2024)</span>
+      <ul class="experience-points">
+        <li>
+          Completed multiple hands-on programming tasks using <strong>C++</strong>,
+          strengthening understanding of core programming concepts and problem-solving skills.
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <!-- Gunshot Detector -->
+    <div class="card project-card">
+      <img src="assets/gunshot.png" alt="Gunshot Direction Detector">
+      <h3>Gunshot Direction Detector System</h3>
+      <p>
+        Designed a system to detect and localize gunshot direction using
+        microphone arrays and signal processing techniques, implemented on
+        Raspberry Pi.
+      </p>
+      <p class="tech">Raspberry Pi • Python • Signal Processing</p>
+      <a href="https://github.com/yourusername/gunshot-detector" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- AI Quiz Generator -->
+    <div class="card project-card">
+      <img src="assets/quiz.png" alt="AI Quiz Generator">
+      <h3>AI Quiz Generator</h3>
+      <p>
+        Built an AI-powered quiz generation system using large language models
+        to automatically generate topic-based questions.
+      </p>
+      <p class="tech">LLMs • Hugging Face • Python</p>
+      <a href="https://github.com/yourusername/ai-quiz-generator" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- Fake Instagram Detector -->
+    <div class="card project-card">
+      <img src="assets/instagram.png" alt="Fake Instagram Detector">
+      <h3>Fake Instagram Account Detector</h3>
+      <p>
+        Developed a machine learning model to identify fake Instagram accounts
+        using bio text analysis, posting patterns, and follower metrics.
+      </p>
+      <p class="tech">Python • Scikit-learn • NLP • Pandas</p>
+      <a href="https://github.com/yourusername/fake-instagram-detector" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- E-Waste Website -->
+    <div class="card project-card">
+      <img src="assets/ewaste.png" alt="E-Waste Management Website">
+      <h3>E-Waste Management Website</h3>
+      <p>
+        Developed a full-stack website to spread awareness about e-waste
+        management, recycling methods, and environmental impact.
+      </p>
+      <p class="tech">HTML • CSS • JavaScript • PHP • MySQL</p>
+      <a href="https://github.com/yourusername/e-waste-website" target="_blank" class="github-link">
+        <i class="fa-brands fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TOOLS -->
+ <!-- TOOLS -->
+<section id="tools" class="section">
+  <h2>Tools & Platforms</h2>
+
+  <div class="grid tools-grid">
+
+    <!-- Programming / Platforms -->
+    <div class="card tool-card">
+      <i class="fa-brands fa-python"></i>
+      <span>Python</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-code"></i>
+      <span>C / C++</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-terminal"></i>
+      <span>MATLAB</span>
+    </div>
+
+    <!-- ML / AI -->
+    <div class="card tool-card">
+      <i class="fa-solid fa-brain"></i>
+      <span>Machine Learning</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-robot"></i>
+      <span>Deep Learning</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-language"></i>
+      <span>NLP</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-chart-line"></i>
+      <span>MLflow</span>
+    </div>
+
+    <!-- Frameworks / DevOps -->
+    <div class="card tool-card">
+      <i class="fa-solid fa-flask"></i>
+      <span>Flask</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-brands fa-docker"></i>
+      <span>Docker</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-cloud"></i>
+      <span>Cloud</span>
+    </div>
+
+    <!-- Databases -->
+    <div class="card tool-card">
+      <i class="fa-solid fa-database"></i>
+      <span>MySQL</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-leaf"></i>
+      <span>MongoDB</span>
+    </div>
+
+    <!-- Tools -->
+    <div class="card tool-card">
+      <i class="fa-brands fa-git-alt"></i>
+      <span>Git</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-brands fa-github"></i>
+      <span>GitHub</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-book"></i>
+      <span>Jupyter</span>
+    </div>
+
+    <div class="card tool-card">
+      <i class="fa-solid fa-laptop-code"></i>
+      <span>LeetCode</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <div class="contact-wrapper">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:ishitamathur927@gmail.com">
+          ishitamathur927@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+917073660987">
+          +91 7073660987
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Jaipur, Rajasthan, India
+      </p>
+    </div>
+
+    <!-- Contact Form -->
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      class="contact-form"
+    >
+      <!-- REQUIRED hidden input -->
+      <input type="hidden" name="form-name" value="contact">
+
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/ishita-mathur-194978290/" target="_blank">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+    <a href="https://www.instagram.com/ishita_mathur08/" target="_blank">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://x.com/IshitaMath3772" target="_blank">
+      <i class="fa-brands fa-x-twitter"></i>
+    </a>
+  </div>
+
+  <p>© 2026 Ishita Mathur</p>
+</footer>
+
+
+</body>
+</html>
